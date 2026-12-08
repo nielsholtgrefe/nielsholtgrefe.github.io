@@ -214,6 +214,23 @@ classes: wide
   </div>
 </section>
 
+<!-- OUTREACH & MEDIA -->
+{% if site.data.cv.outreach.size > 0 %}
+<section class="cv-section">
+  <h2 class="cv-section-title">Outreach &amp; media</h2>
+  {% for o in site.data.cv.outreach %}
+  <div class="cv-row">
+    <div class="cv-period">{{ o.year }}</div>
+    <div class="cv-body">
+      <span class="cv-title">{{ o.title }}</span>
+      {% if o.place %}<span class="cv-place">{{ o.place }}</span>{% endif %}
+      {% if o.note %}<span class="cv-note">{{ o.note }}</span>{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
 <!-- SKILLS -->
 <section class="cv-section">
   <h2 class="cv-section-title">Skills &amp; software</h2>

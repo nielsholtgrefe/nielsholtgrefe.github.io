@@ -62,6 +62,12 @@ talks:
     place: "Mathematical and Computational Evolutionary Biology (MCEB), Granada, Spain"
     note: "contributed talk"
 
+outreach:
+  - year: 2026
+    title: "Interview on AI in mathematical research"
+    place: "Delta, TU Delft's independent news platform"
+    note: 'article: <a href="https://delta.tudelft.nl/en/article/suddenly-ai-conjures-proofs-tu-delft-mathematicians-stare-at-in-disbelief-whats-next">“Suddenly AI conjures proofs TU Delft mathematicians stare at in disbelief. What’s next?”</a> (<a href="https://delta.tudelft.nl/article/plots-komt-ai-met-bewijzen-waar-tu-wiskundigen-met-ongeloof-naar-staren-wat-nu">Dutch version</a>)'
+
 skills:
   - group: "Programming"
     items: "Python, R, Macaulay2, Matlab, Maple, LaTeX, Excel, Qt, HTML, Git, TensorFlow, Keras"
