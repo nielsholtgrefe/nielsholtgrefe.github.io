@@ -167,24 +167,28 @@
   preprint-identifier: "2610.07855"
   preprint-url: "https://arxiv.org/abs/2610.07855"
   abstract: >
-    Phylogenetic networks generalize phylogenetic trees as models of evolutionary
-    history, allowing lineages to merge as well as to diverge. For many types of genetic
-    data the root position of such a network cannot be recovered, so that only a
-    <em>semi-directed</em> network can be inferred: a mixed graph in which only the edges
-    entering a reticulation vertex are directed. A common strategy for inferring such a
-    network is to first infer the subnetwork it induces on each set of \( k\geq 3 \) of
-    its leaves, called a <em>\( k \)-net</em>, and then to assemble these pieces. This
-    can only succeed if the \( k \)-nets determine the network, in which case that
-    network is said to be <em>encoded</em> by its \( k \)-nets. Semi-directed networks of
-    level-1 and 2, those whose biconnected components contain at most one, respectively
-    two, reticulations, are known to be encoded by their \( 4 \)-nets, or
-    <em>quarnets</em>, whereas level-3 networks are not. Even so, in this paper we show
-    that level-3 semi-directed networks are encoded by their \( 5 \)-nets, or
-    <em>quinnets</em>, and we characterize the limitation of quarnets exactly: we show
+    Phylogenetic networks generalize evolutionary trees, allowing lineages to not only
+    diverge but also to merge for representing evolutionary processes such as
+    hybridization and horizontal gene transfer. For many models of sequence evolution and
+    gene tree formation, a network's root cannot be recovered, so that only a
+    <em>semi-directed</em> network can be inferred: a network in which only the edges
+    entering a reticulation vertex are directed. Hence, semi-directed networks have
+    started to become a popular tool for representing evolutionary histories. A common
+    strategy for inferring such a network is to first infer the subnetwork it induces on
+    each set of \( k\geq 3 \) taxa, called a <em>\( k \)-net</em>, and then to assemble
+    these pieces. This can only succeed if the \( k \)-nets determine the network, in
+    which case that network is said to be <em>encoded</em> by its \( k \)-nets.
+    Semi-directed networks of level-1 and 2, those whose reticulated components contain
+    at most one, respectively two, reticulations, are known to be encoded by their
+    \( 4 \)-nets, or <em>quarnets</em>, whereas level-3 networks are not. Even so, in this
+    paper we show that level-3 semi-directed networks are encoded by their \( 5 \)-nets,
+    or <em>quinnets</em>, and we characterize the limitation of quarnets exactly: we show
     that a single previously reported counterexample captures the only obstruction, every
-    other level-3 network being encoded by its quarnets. Our proofs rest on a collection
-    of encoding results for individual structural features of a network, which we
-    establish for networks of arbitrary level and which are of independent interest.
+    other level-3 network being encoded by its quarnets. Thus, methods that assemble
+    quarnets cannot reconstruct level-3 networks in general, whereas quinnets contain
+    enough information to do so. This is an important result since it provides the
+    theoretical underpinnings needed to help develop quintet-based methods for
+    constructing semi-directed networks.
 
 - title: "On Tree-Network Distinguishability and Full Identifiability of Phylogenetic Networks"
   id: full-identifiability
