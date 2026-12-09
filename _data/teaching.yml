@@ -106,6 +106,9 @@
   # is simply another entry. `role` is the capacity ("Reviewer" / "Sub-reviewer")
   # and `years` holds the single year that review was done. Newest first.
   items:
+    - role: "Sub-reviewer"
+      title: "RECOMB"
+      years: ["2026"]
     - role: "Reviewer"
       title: "Molecular Biology and Evolution"
       years: ["2026"]
