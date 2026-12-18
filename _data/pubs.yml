@@ -47,28 +47,33 @@
   preprint-server: "bioRxiv"
   preprint-identifier: "10.64898/2026.12.03.771203"
   preprint-url: "https://www.biorxiv.org/content/10.64898/2026.12.03.771203"
+  data-url: "https://doi.org/10.5281/zenodo.25282086"
   abstract: >
-    Phylogenetic networks are increasingly used to represent evolutionary histories with
-    reticulation events: hybridization, introgression and other events where lineages
-    merge. A prerequisite for reliable network inference is identifiability: different
-    networks must give rise to different distributions of the data. Without
+    Phylogenetic networks are increasingly used to represent evolutionary histories
+    featuring reticulation events: hybridization, introgression and other events where
+    lineages merge. A prerequisite for reliable network inference is identifiability:
+    different networks must give rise to different distributions of the data. Without
     identifiability, no method can be guaranteed to reconstruct the right network, even
     from perfect data. Here we show that, under several popular models, identifiability
     holds for a much larger class than previously known, which may contain arbitrarily
     many reticulations in complex arrangements. The main condition is that reticulation
     events are not too close: at least two lineages must branch off between any pair of
-    nearby reticulation events. As we demonstrate, this alone is not enough: reticulation
-    events must also be interpretable as merging co-existing populations. These local
-    conditions suffice for identifiability, although, depending on the data and model,
-    small cycles may have to be left unoriented. Specifically, we prove that binary,
-    semi-directed networks satisfying these conditions are identifiable from quartet
-    concordance factors of gene trees, both when gene trees are displayed by the network
-    and when they arise under the network multispecies coalescent model, which also
-    accounts for incomplete lineage sorting, as well as from site pattern frequencies
-    under the Jukes-Cantor and Kimura two-parameter models. Our proofs rely on showing that
-    such networks are determined by their displayed quartets, and so provide a theoretical
-    foundation for statistically consistent, quartet-based network inference without
-    restrictions on the global shape of the network.
+    nearby reticulation events. As we demonstrate, this alone is not enough:
+    reticulation events must also be interpretable as merging coexisting populations.
+    These local conditions suffice for identifiability, although, depending on the data
+    and model, small cycles may have to be left unoriented. Specifically, we prove that
+    binary, semi-directed networks satisfying these conditions are identifiable from
+    quartet concordance factors of gene trees, both when gene trees are displayed by the
+    network and when they arise under the network multispecies coalescent model, which
+    also accounts for incomplete lineage sorting, as well as from site pattern
+    frequencies under the Jukes-Cantor and Kimura two-parameter models. We show that
+    most networks simulated with a birth-death-hybridization process fall inside the
+    class when reticulation and extinction rates are low. Since our proofs rely on
+    showing that networks in this class are determined by their displayed quartets, they
+    provide a theoretical foundation for statistically consistent, quartet-based network
+    inference without restrictions on the global shape of the network. We illustrate the
+    applicability of our results by reanalyzing a data set for Puerto Rican
+    <em>Anolis</em> lizards.
 
 - title: "Consensus methods for trees of blobs and level-1 phylogenetic networks"
   id: consensus-level1
